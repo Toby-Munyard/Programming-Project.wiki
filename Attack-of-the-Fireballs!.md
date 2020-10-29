@@ -21,3 +21,6 @@ The ship behaves however the player does, the pickups spawn randomly inside the 
  
 
 **What variables/ constants will you need?**
+Copy paste when you're in dtc 
+
+I need Xpos, Ypos, width and height for every sprite in order to have collisions between the different sprites so the game can function as intended. I need constants for my movement keys and space bar so that all my movement and attacks function properly without any bugs and glitches.
