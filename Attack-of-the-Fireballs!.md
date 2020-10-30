@@ -21,6 +21,32 @@ The ship behaves however the player does, the pickups spawn randomly inside the 
  
 
 **What variables/ constants will you need?**
-Copy paste when you're in dtc 
+var PlayerXpos = 0;
+var PlayerYpos = 0;
+const PLAYER_SIZE = 60;
+var PlayerXspeed = 10;
+var PlayerYspeed = 10;
+var ship = new Image();
+ship.src = 'images/Ship.png'
+These are for the player to function, these variables are used for the enemies and pickups minus the speed ones to ensure I know that they are similar and function in the same way.
 
+var backgroundheight = 800;
+var backgroundwidth = 1000;
+var background = new Image();
+var Endgame = new Image();
+background.src = 'images/Background.jpg';
+Endgame.src = 'images/Endgame.jpg'
+These are for the background to give it a set size and texture.
+       
+var leftKeyPressed = false;        
+var rightKeyPressed = false;        
+var upKeyPressed = false;       
+var downKeyPressed = false;
+
+const LEFT_KEY = 37;
+const UP_KEY = 38;
+const RIGHT_KEY = 39
+const DOWN_KEY = 40;
+const SPACE_KEY = 32;
+These are for the player to move no matter where they are on the canvas.
 I need Xpos, Ypos, width and height for every sprite in order to have collisions between the different sprites so the game can function as intended. I need constants for my movement keys and space bar so that all my movement and attacks function properly without any bugs and glitches.
