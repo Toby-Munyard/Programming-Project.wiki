@@ -50,3 +50,18 @@ These are for the background to give it a set size and texture.
 `const SPACE_KEY = 32;`
 These are for the player to move no matter where they are on the canvas.
 I need Xpos, Ypos, width and height for every sprite in order to have collisions between the different sprites so the game can function as intended. I need constants for my movement keys and space bar so that all my movement and attacks function properly without any bugs and glitches.
+
+Describe 2 relevant implications 
+
+Functionality = ensuring that the program functions consistently in all cases without bugs or ambiguity. 
+Difficulty = ensuring that players of all skill levels can play my game.  
+
+explaining 2 relevant implications 
+
+Functionality = This is to ensure the users can all consistently get the most out of the experience when using a game or program.    
+Difficulty = This is so all users can have the experience they want to have when playing my game, whether that is easy, medium or hard.
+
+Addressing 2 relevant implications 
+
+Functionality = I provided and written instructions alongside the gameCanvas so users know the keys and the goal of the game. I also tested every stage of the game to ensure all bugs were fixed by the time the game was completed. 
+Difficulty = I have provided a prompt at the beginning of the game that asks the player to select either easy, medium or hard and the game will scale accordingly the prompt will only accept these three difficulties and will reprompt if one of them is not entered
