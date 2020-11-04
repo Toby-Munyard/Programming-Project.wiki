@@ -1,6 +1,6 @@
 ``Welcome to the Programming-Project wiki!
 
-**How do you win?** 
+**How do you win?**  
 There is no winning, I have decided that the game will simply be a endless game where your objective is just to survive for as long as possible in order to obtain a higher score, I guess getting a new high score could be considered winning.
  
 
