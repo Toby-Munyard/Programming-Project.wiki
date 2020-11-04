@@ -56,7 +56,7 @@ Describe 2 relevant implications
 Functionality = ensuring that the program functions consistently in all cases without bugs or ambiguity. 
 Difficulty = ensuring that players of all skill levels can play my game.  
 
-explaining 2 relevant implications 
+Explaining 2 relevant implications 
 
 Functionality = This is to ensure the users can all consistently get the most out of the experience when using a game or program.    
 Difficulty = This is so all users can have the experience they want to have when playing my game, whether that is easy, medium or hard.
