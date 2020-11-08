@@ -64,4 +64,5 @@ Difficulty = This is so all users can have the experience they want to have when
 Addressing 2 relevant implications 
 
 Functionality = I provided and written instructions alongside the gameCanvas so users know the keys and the goal of the game. I also tested every stage of the game to ensure all bugs were fixed by the time the game was completed. 
+
 Difficulty = I have provided a prompt at the beginning of the game that asks the player to select either easy, medium or hard and the game will scale accordingly the prompt will only accept these three difficulties and will reprompt if one of them is not entered
