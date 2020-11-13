@@ -21,17 +21,17 @@ The ship behaves however the player does, the pickups spawn randomly inside the 
  
 
 **What variables/ constants will you need?**
-`var PlayerXpos = 0;`
-`var PlayerYpos = 0;`
-`const PLAYER_SIZE = 60;`
-`var PlayerXspeed = 10;`
-`var PlayerYspeed = 10;`
+`var PlayerXpos`
+`var PlayerYpos`
+`const PLAYER_SIZE`
+`var PlayerXspeed`
+`var PlayerYspeed`
 `var ship = new Image();`
 `ship.src = 'images/Ship.png'`
 These are for the player to function, these variables are used for the enemies and pickups minus the speed ones to ensure I know that they are similar and function in the same way.
 
-`var backgroundheight = 800;`
-`var backgroundwidth = 1000;`
+`var backgroundheight`
+`var backgroundwidth`
 `var background = new Image();`
 `var Endgame = new Image();`
 `background.src = 'images/Background.jpg';`
