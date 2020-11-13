@@ -48,6 +48,12 @@ These are for the background to give it a set size and texture.
 `const RIGHT_KEY = 39`
 `const DOWN_KEY = 40;`
 `const SPACE_KEY = 32;`
+
+function colorRect(x, y, w, h, c) {
+            canvasContext.fillStyle = c;
+            canvasContext.fillRect(x, y, w, h);
+        } // end func canvas background
+
 These are for the player to move no matter where they are on the canvas.
 I need Xpos, Ypos, width and height for every sprite in order to have collisions between the different sprites so the game can function as intended. I need constants for my movement keys and space bar so that all my movement and attacks function properly without any bugs and glitches.
 
